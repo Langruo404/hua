@@ -1,0 +1,5 @@
+{"tokens":["~","＊","甲","乙","丙","丁","戊"],"old":5,"rows":[
+{"split":"train","text":"甲乙丁戊甲"},
+{"split":"train","text":"丙丙戊乙丙"},
+{"split":"val","text":"丁丁乙丙丁"},
+{"split":"test","text":"戊戊戊丙甲"}]}

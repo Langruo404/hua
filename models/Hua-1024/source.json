@@ -1,0 +1,7 @@
+{
+  "run": "s5/winter/B1224",
+  "checkpoint_sha256": "d98791c3d5595336be55c70c05114f94e5af8e8aab77c2f4eba2e55d9cc249f4",
+  "vocab_sha256": "e99d2496fdbaff16a50be56be23fae275d4f355c62e36eab4a47d0d42709d24d",
+  "lineage": "S3 B1225 \u2192 S5 B1224 \u00b7 experimental expansion",
+  "original_html_sha256": "b64b573c6baa96f0747d6fc91ed2f5b1c61607dc2dd4b3ad92ce6932bc476982"
+}

@@ -1,0 +1,7 @@
+{
+  "S1": {"from":384,"to":387,"updates":60,"train":["new_input","new_output"]},
+  "S2": {"from":384,"to":416,"max_epochs":30,"patience":3,"routes":["A","B","C","D"],"selected":"C1225"},
+  "S3": {"from":416,"to":512,"max_epochs":30,"patience":3,"routes":["A","B"],"selected":"B1225","epoch":19,"lr_new":0.003,"lr_old":0.00003,"unfreeze_epoch":2},
+  "S4": {"from":512,"to":768,"epochs":12,"routes":["A","B","C","D"],"accepted":false,"research_only":"C1225"},
+  "S5": {"from":{"A":768,"B":512,"C":384},"to":1024,"epochs":12,"targets_per_epoch":203715,"A_deduction":1426800,"A_inherited":713400,"A_unused":81,"selected":"B1224","epoch":6,"lr_new":0.002,"lr_old":0.0002,"unfreeze_epoch":2,"batch":8,"clip":1,"short_max_chars":35,"short_weight":3,"eos_weight":2.25,"optimizer":"AdamW","weight_decay":0}
+}

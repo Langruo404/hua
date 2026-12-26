@@ -1,0 +1,10 @@
+{
+  "vocab_size": 512,
+  "context": 128,
+  "width": 128,
+  "layers": 2,
+  "heads": 2,
+  "dtype": "float32",
+  "architecture": "Hua",
+  "stored_scalars": 704512
+}

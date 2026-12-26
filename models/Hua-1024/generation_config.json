@@ -1,0 +1,10 @@
+{
+  "temperature": 0.85,
+  "seed": 20261224,
+  "max_new_tokens": 64,
+  "bos_token_id": 0,
+  "eos_token_id": 0,
+  "suppress_tokens": [
+    1
+  ]
+}
